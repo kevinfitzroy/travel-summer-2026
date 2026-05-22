@@ -78,22 +78,40 @@
 
 ---
 
-## 📁 项目结构
+## 📁 项目结构 — 专项内容索引
 
 ```
 travel-summer-2026/
-├── README.md                          # 👈 项目总览（本文件）
-├── route-planning/
-│   ├── going-west.md                  # 去程：大同→呼和浩特→...→乌鲁木齐
-│   ├── xinjiang.md                    # 新疆段：伊犁环线+G218绕行+喀什+帕米尔
-│   └── return.md                      # 返程：G7京新高速回大同
-├── attractions/
-│   ├── kid-friendly.md                # 适合小孩的景点（按城市分类）
-│   └── adult-hotspots.md              # 大人网红/打卡景点
-└── transport/
-    ├── rv-info.md                     # 房车选型/营地/补给/天气/必带清单
-    └── logistics.md                   # 详细里程道路编号表 + 风险标注
+├── 📄 README.md              ← 项目总览、人员车辆、路线概览、必去清单
+│
+├── 📂 route-planning/        ← 路线规划
+│   ├── going-west.md         → 去程：大同→呼和浩特→...→乌鲁木齐（每段景点+美食）
+│   ├── xinjiang.md           → 新疆段：伊犁环线+G218绕行库尔勒+南疆喀什
+│   │                        → 独库限行政策 / 车型尺寸核对 / C型房车实测案例
+│   └── return.md             → 返程：G7京新高速→额济纳旗→巴彦淖尔→大同
+│
+├── 📂 attractions/           ← 景点分类
+│   ├── kid-friendly.md       → 适合小孩的景点（按城市/路段，含房车出行清单）
+│   └── adult-hotspots.md     → 大人网红/打卡景点、摄影Tips、注意事项
+│
+├── 📂 transport/             ← 交通与后勤
+│   ├── rv-info.md            → 房车参数 / 营地分布 / 加油策略 / 天气 / 必备证件
+│   └── logistics.md          → 📊 四段明细表（去程/新疆/返程A/返程B）
+│                              → 道路编号 / 里程 / 驾驶时长 / 沿途景点
+│                              → 🔴高风险路段标注
 ```
+
+### 快速导航
+
+| 想查什么 | 去哪个文件 |
+|---------|----------|
+| 去程每段详细景点 | [`route-planning/going-west.md`](route-planning/going-west.md) |
+| 新疆深度游方案（含喀什） | [`route-planning/xinjiang.md`](route-planning/xinjiang.md) |
+| 返程路线选择 | [`route-planning/return.md`](route-planning/return.md) |
+| 小孩能玩什么 | [`attractions/kid-friendly.md`](attractions/kid-friendly.md) |
+| 大人网红打卡点 | [`attractions/adult-hotspots.md`](attractions/adult-hotspots.md) |
+| 房车参数/营地/天气 | [`transport/rv-info.md`](transport/rv-info.md) |
+| 全程里程/道路编号/风险 | [`transport/logistics.md`](transport/logistics.md) |
 
 ---
 
