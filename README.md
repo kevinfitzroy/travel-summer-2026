@@ -89,6 +89,7 @@
 travel-summer-2026/
 ├── README.md                  ← 总览、人员车辆、路线、天数实话
 ├── route-planning/
+│   ├── decisions.md           → 🔀 待定决策（带默认值，先不用定）
 │   ├── itinerary.md           → 🆕 按舒适节奏的分段日程（核心交付）+ 压缩指南
 │   ├── going-west.md          → 去程：大同→乌鲁木齐（每段景点+美食）
 │   ├── xinjiang.md            → 新疆段：伊犁+独库南段+南疆喀什+帕米尔
@@ -105,6 +106,7 @@ travel-summer-2026/
 
 | 想查什么 | 去哪个文件 |
 |---------|----------|
+| 🔀 还没定的选择（带默认值，先不用定） | [`route-planning/decisions.md`](route-planning/decisions.md) |
 | 按天的舒适节奏日程 / 压缩指南 | [`route-planning/itinerary.md`](route-planning/itinerary.md) |
 | 去程每段详细景点 | [`route-planning/going-west.md`](route-planning/going-west.md) |
 | 新疆深度游（独库南段+喀什+帕米尔） | [`route-planning/xinjiang.md`](route-planning/xinjiang.md) |
